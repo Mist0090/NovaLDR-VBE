@@ -5,7 +5,7 @@ org 0x7C00 ; Set image base
 %define STAGE2_MEM_BASE    0x00007E00                  						        ; Second stage bootloader base in memory (0x00007C00 + 0x00000200)
 %define STAGE2_SECTOR_SIZE 6                                  						; Second stage bootloader size in sectors
 %define KRNL_MEM_BASE      STAGE2_MEM_BASE + 0x200 * STAGE2_SECTOR_SIZE				; Kernel base in memory
-%define KRNL_SECTOR_SIZE   14                                 						; Kernel size in sectors
+%define KRNL_SECTOR_SIZE   64                                 						; Kernel size in sectors
 %define BLDR_SIZE          512 + STAGE2_SECTOR_SIZE * 512     						; Size of bootloader binary
 %define BINARY_SIZE        BLDR_SIZE + KRNL_SECTOR_SIZE * 512 						; Size of binary
 
